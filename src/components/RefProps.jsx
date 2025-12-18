@@ -53,8 +53,10 @@ function RefProps() {
 
   return (
     <section className="p-8 bg-white rounded-xl shadow-lg">
+      <div className='flex justify-between items-center'>
       <h2 className="text-3xl font-bold mb-4 text-gray-800">Ref Props</h2>
-      <p className="text-gray-600 mb-6">
+      <a href="https://github.com/Mayuresh1004/react-concepts-tutor/blob/main/src/components/RefProps.jsx" target='_blank' className='text-blue-600 underline'>Code Snippet</a>
+      </div>      <p className="text-gray-600 mb-6">
         Refs provide a way to access DOM nodes or React elements directly. Use{" "}
         <code className="bg-gray-100 px-2 py-1 rounded text-sm">
           forwardRef

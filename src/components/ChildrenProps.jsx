@@ -34,8 +34,10 @@ function Container({ children, layout = "vertical" }) {
 function ChildrenProps() {
   return (
     <section className="p-8 bg-white rounded-xl shadow-lg">
+      <div className='flex justify-between items-center'>
       <h2 className="text-3xl font-bold mb-4 text-gray-800">Children Props</h2>
-      <p className="text-gray-600 mb-6">
+      <a href="https://github.com/Mayuresh1004/react-concepts-tutor/blob/main/src/components/ChildrenProps.jsx" target='_blank' className='text-blue-600 underline'>Code Snippet</a>
+      </div>      <p className="text-gray-600 mb-6">
         The{" "}
         <code className="bg-gray-100 px-2 py-1 rounded text-sm">children</code>{" "}
         prop allows you to pass JSX elements or components as children to other

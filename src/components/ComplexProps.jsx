@@ -136,9 +136,10 @@ function ComplexProps() {
 
   return (
     <section className="p-8 bg-white rounded-xl shadow-lg">
-      <h2 className="text-3xl font-bold mb-4 text-gray-800">
-        Complex/Nested Props
-      </h2>
+       <div className='flex justify-between items-center'>
+      <h2 className="text-3xl font-bold mb-4 text-gray-800">Complex/Nested Props</h2>
+      <a href="https://github.com/Mayuresh1004/react-concepts-tutor/blob/main/src/components/ComplexProps.jsx" target='_blank' className='text-blue-600 underline'>Code Snippet</a>
+      </div>
       <p className="text-gray-600 mb-6">
         Complex props allow you to pass nested objects and functions, enabling
         sophisticated component configurations and interactions.

@@ -28,8 +28,12 @@ function BasicProps({text,color,size,onClick,disabled}) {
 
    
    <section className='p-8 bg-white rounded-xl shadow-2xl'>
-
+      
+      <div className='flex justify-between items-center'>
       <h2 className="text-3xl font-bold mb-4 text-gray-800">Basic Props</h2>
+      <a href="https://github.com/Mayuresh1004/react-concepts-tutor/blob/main/src/components/BasicProps.jsx" target='_blank' className='text-blue-600 underline'>Code Snippet</a>
+      </div>
+      
     <p className='mb-6 text-gray-600'>Props are arguments passed to React components. They allow you to pass data from parent to child components.</p>
    
     <div className='space-y-4'>

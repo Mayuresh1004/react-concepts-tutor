@@ -120,8 +120,9 @@ export default function ThemeToggler() {
           <ThemeToggleButton />
         </div>
       </div>
+      <a href="https://github.com/Mayuresh1004/react-concepts-tutor/blob/main/src/components/ThemeToggler.jsx" target='_blank' className='text-blue-600 underline'>Code Snippet</a>
 
-      <p className={`mb-6 ${isDark ? "text-gray-300" : "text-gray-600"}`}>
+      <p className={`mt-4 mb-6 ${isDark ? "text-gray-300" : "text-gray-600"}`}>
         This section demonstrates theme toggling using Context API and props.
         The theme state is shared across all child components without prop
         drilling.
